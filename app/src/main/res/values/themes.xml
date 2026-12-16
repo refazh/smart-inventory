@@ -1,0 +1,6 @@
+<resources>
+<style name="Theme.Smartinventorycoldchain" parent="Theme.MaterialComponents.Light.NoActionBar">
+<item name="colorPrimary">#681934</item><item name="colorSecondary">#8C1E44</item>
+<item name="android:windowBackground">#FCF8FA</item><item name="android:windowLightStatusBar">true</item>
+<item name="android:fontFamily">sans-serif</item><item name="android:colorAccent">#681934</item>
+</style></resources>

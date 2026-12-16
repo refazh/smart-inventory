@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.extend.smart_inventory_cold_chain.ui.fragments.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/stokFragment"
+        android:name="com.extend.smart_inventory_cold_chain.ui.fragments.StokFragment"
+        android:label="Stok"
+        tools:layout="@layout/fragment_stok" />
+
+    <fragment
+        android:id="@+id/alertFragment"
+        android:name="com.extend.smart_inventory_cold_chain.ui.fragments.AlertFragment"
+        android:label="Alert"
+        tools:layout="@layout/fragment_alert" >
+        <argument
+            android:name="id"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loadFragment"
+        android:name="com.extend.smart_inventory_cold_chain.ui.fragments.LoadFragment"
+        android:label="Load"
+        tools:layout="@layout/fragment_load" />
+
+    <fragment
+        android:id="@+id/editFragment"
+        android:name="com.extend.smart_inventory_cold_chain.ui.fragments.EditFragment"
+        android:label="Edit"
+        tools:layout="@layout/fragment_edit" >
+        <argument
+            android:name="id"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/transactionFragment"
+        android:name="com.extend.smart_inventory_cold_chain.ui.fragments.TransactionFragment"
+        android:label="Transaction"
+        tools:layout="@layout/fragment_transaction" >
+        <argument
+            android:name="screen"
+            app:argType="string"
+            android:defaultValue="Masuk" />
+        <argument
+            android:name="id"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.extend.smart_inventory_cold_chain.ui.fragments.HistoryFragment"
+        android:label="History"
+        tools:layout="@layout/fragment_history" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.extend.smart_inventory_cold_chain.ui.fragments.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>

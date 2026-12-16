@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ink">#271924</color>
+    <color name="muted">#705F69</color>
+    <color name="wine">#681934</color>
+    <color name="red">#981C40</color>
+    <color name="soft">#F5E6EB</color>
+    <color name="amber">#884900</color>
+    <color name="cream">#FFF1D6</color>
+    <color name="green">#166449</color>
+    <color name="mint">#E4F5ED</color>
+</resources>
